@@ -11,7 +11,7 @@ Research Areas: Theoretical Physics, Machine Learning, Bioinformatics, Astrobiol
 <h2>2026</h2>
 Saira Batool, Muhammad Imran, B.A. McKinney (2026). "Optimal Resource Allocation in a Bacterial Growth Model Under Cold Stress and Temperature." <i>Computer Modeling in Engineering & Sciences</i>, 146(3), 30. <a href="https://doi.org/10.32604/cmes.2026.079067">https://doi.org/10.32604/cmes.2026.079067</a>
 <p></p>
-Lily A. Clough and B. A. McKinney (2026), "Dimensional hierarchy of pseudopotential bound states in arbitrary spatial dimensions," <i>Submitted</i>.
+Lily A. Clough and B. A. McKinney (2026), "Dimensional hierarchy of zero-range bound states across odd and even dimensions under harmonic confinement," <i>Physical Review A</i>, Accepted.
 <p></p>
 Saira Batool; Muhammad Imran; B. A. McKinney (2026). "Optimal Chemotherapy Control and Dynamics of Tumor–Immune Interactions." <i>MDPI Mathematics</i>i>, 14(17), 3169. <a href="https://doi.org/10.3390/math14173169">https://doi.org/10.3390/math14173169</a>
 <p></p>
