@@ -32,6 +32,9 @@ Patrick Kampmeyer, Bryan A. Dawkins, Ryan J. Urbanowicz, Kia Kazemi-Nia, B. A. M
 Hamideh Khaleghpour, B.A. McKinney, "Leakage-Safe Graph Features for Interpretable Fraud Detection in Temporal Transaction Networks," <i>Submitted</i>. 
 <p></p>
 Setareh Akbari, Jamie Li, B.A. McKinney, "Balancing Utility and Privacy: Evaluating Synthetic Gene Expression Data with a Novel Dilution Metric for Feature Stability," <i>Submitted</i>. 
+<p></p>
+Saira Batool; Muhammad Imran; Ismail Abdulrashid; Abdullah Asilkalkan; Mohamed Khalafalla; Ali Dag; Mohammad Meysami; Brett A McKinney, "Geographic information resolution for respiratory burden forecasting and healthcare capacity planning," <i>Submitted.</i>
+<p></p>
  
   <h2>2025</h2>
 
